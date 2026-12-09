@@ -11,8 +11,8 @@ We are always seeking motivated students and young researchers to join our team.
 <div style="display: flex; align-items: center; background-color: #ffeb3b; padding: 20px; border: 2px solid #f57c00; border-radius: 5px; margin-bottom: 20px;">
     <img src="/images/exclamation_bis.png" alt="Alert Icon" style="width: 100px; height: auto; margin-right: 15px;">
     <div>
-        <h2 style="margin: 0; color: #d32f2f;">PhD Opportunity</h2>
-        <p style="margin: 5px 0;">Together with Xavier Noblin, we are recruiting <strong>one PhD student (experimentalist)</strong>, to begin in November 2026, focusing on the optical imaging of embolism in plants, and on their replication in biomimetic artifical microchannels, using microfluidics techniques via clean room microfabrication. 
+        <h2 style="margin: 0; color: #d32f2f;">PhD Opportunities</h2>
+        <p style="margin: 5px 0;"> We are looking for a M2 intern who is interested by following up as a PhD student in October 2027
             
 For more information, contact us by email: ludovic.keiser[at]univ-cotedazur.fr</p>
     </div>
