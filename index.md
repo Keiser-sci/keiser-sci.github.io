@@ -20,9 +20,13 @@ Welcome to my personal research page. I am <strong>Ludovic Keiser</strong>, a [C
 
 ## Latest News
 
-- June 1, 2026: [Paolo Botticini](https://bopaolo.github.io/), from Brescia Univ. (Italy) joined the team as a new postdoctoral researcher on the ERC Project EMBIOMO
+- December 1, 2026 : Javiera Catalan, from Universidad de Santiago de Chile, joined the team as a PhD student on the ERC Project EMBIOMO. She will work with Xavier Noblin and myself. 
+
+- June 1, 2026: [Paolo Botticini](https://bopaolo.github.io/), from Brescia Univ. (Italy), joined the team as a new postdoctoral researcher on the ERC Project EMBIOMO
 
 - May 1, 2026: Jakob Lehmann, from Wuppertal Univ. (Germany), joined the team as a new engineer on the ERC Project EMBIOMO
+
+- October 1, 2026: Karen Trevia started her PhD in the team, working with Christophe Raufaste and myself on interfacial hydrodynamics in the vicinity of rough permeable substrates.
 
 - September 4, 2025: I am pleased to announce that my proposal [EMBIOMO](https://cordis.europa.eu/project/id/101221625) has been awarded a **Starting Grant** by the European Research Council for the period 2026–2030. We will develop experimental and theoretical models to gain deeper insights into the dynamics of **embolism** in plant leaves
 
