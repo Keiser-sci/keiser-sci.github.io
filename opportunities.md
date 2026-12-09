@@ -12,7 +12,7 @@ We are always seeking motivated students and young researchers to join our team.
     <img src="/images/exclamation_bis.png" alt="Alert Icon" style="width: 100px; height: auto; margin-right: 15px;">
     <div>
         <h2 style="margin: 0; color: #d32f2f;">PhD Opportunities</h2>
-        <p style="margin: 5px 0;"> We are looking for a M2 intern who is interested by following up as a PhD student in October 2027
+        <p style="margin: 5px 0;"> We are looking for a M2 intern who is interested by following up as a PhD student in October 2027. He/She will work on the development of compliant microfluidic fluid networks.
             
 For more information, contact us by email: ludovic.keiser[at]univ-cotedazur.fr</p>
     </div>
