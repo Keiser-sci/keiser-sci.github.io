@@ -26,7 +26,7 @@ Welcome to my personal research page. I am <strong>Ludovic Keiser</strong>, a [C
 
 - May 1, 2026: Jakob Lehmann, from Wuppertal Univ. (Germany), joined the team as a new engineer on the ERC Project EMBIOMO
 
-- October 1, 2026: Karen Trevia started her PhD in the team, working with Christophe Raufaste and myself on interfacial hydrodynamics in the vicinity of rough permeable substrates.
+- October 1, 2025: Karen Trevia started her PhD in the team, working with Christophe Raufaste and myself on interfacial hydrodynamics in the vicinity of rough permeable substrates.
 
 - September 4, 2025: I am pleased to announce that my proposal [EMBIOMO](https://cordis.europa.eu/project/id/101221625) has been awarded a **Starting Grant** by the European Research Council for the period 2026–2030. We will develop experimental and theoretical models to gain deeper insights into the dynamics of **embolism** in plant leaves
 
