@@ -122,7 +122,7 @@ title: "Publications"
         <strong>[14] Releasing long bubbles trapped in thin capillaries via tube centrifugation and inclination.</strong><br>
         <span style="font-size: 0.9em;">Alice Marcotte, Pier Giuseppe Ledda, Valentin Buriasco, Paul Dené, François Gallaire &  <strong>Ludovic Keiser</strong></span><br>
         <em>Journal of Fluid Mechanics</em>, 999: A9 (2024) 
-        [<a href="[https://doi.org/10.1017/jfm.2024.746">Publisher</a>] 
+        [<a href="https://doi.org/10.1017/jfm.2024.746">Publisher</a>] 
         [<a href="publications/Marcotte_JFM_2024_editor.pdf">PDF</a>] 
         <button onclick="toggleAbstract('abstract14')" style="background:none; color:blue; border:none; cursor:pointer;">Show Abstract</button>
         <div id="abstract14" style="display:none; margin-top: 10px; font-size: 0.9em;">
