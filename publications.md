@@ -34,7 +34,6 @@ title: "Publications"
     </div>
 </li>
 
-
 <strong style="color: #007acc;">Published</strong>
 
 <ul style="list-style-type: none; padding: 0;">
@@ -42,16 +41,16 @@ title: "Publications"
     <!-- Text Section -->
     <div style="flex: 3; padding-right: 5px;">
         <strong>[18] Nonlinear dynamics of air invasion in one-dimensional compliant fluid networks.</strong><br>
-        <span style="font-size: 0.9em;">Ludovic Jami, François-Xavier Gauci, Céline Cohen, Xavier Noblin & <strong>Ludovic Keiser</strong></span><br>
-        <em>accepted manuscript in Physical Review E (2025)</em> 
-        [<a href="https://doi.org/10.48550/arXiv.2503.19229">arXiv</a>] 
-        [<a href="publications/Jami2025_arXiv.pdf">PDF</a>] 
-        <button onclick="toggleAbstract('abstractS2')" style="background:none; color:blue; border:none; cursor:pointer;">Show Abstract</button>
-        <div id="abstractS2" style="display:none; margin-top: 10px; font-size: 0.9em;">
-            <strong>Abstract:</strong> Vascular networks exhibit a remarkable diversity of architectures and transport mechanisms across biological systems. Inspired by embolism propagation in plant xylem, where air invades water-filled conduits under negative pressure, we study air penetration in compliant one-dimensional hydrodynamic networks experiencing mass loss by pervaporation. Using a theoretical framework grounded in biomimetic models, we show that embolism dynamics are shaped by the interplay between network compliance and viscous dissipation. In particular, the competition between two timescales (the pressure diffusion time, $\tau_\mathrm{diff}$, and the pervaporation time, $\tau_\mathrm{pv}$) governs the emergence of complex, history-dependent behaviors. When $\tau_\mathrm{diff} \sim \tau_\mathrm{pv}$, we uncover a nonlinear feedback between the internal pressure field and the embolism front, leading to transient depressurization and delayed interface motion. These results offer a minimal framework for understanding embolism dynamics in slow-relaxing vascular systems and provide design principles for soft microfluidic circuits with tunable, nonlinear response.
+        <span style="font-size: 0.9em;">Ludovic Jami, François-Xavier Gauci, Céline Cohen, Xavier Noblin &amp; <strong>Ludovic Keiser</strong></span><br>
+        <em>Physical Review E, <strong>113</strong>, 015103 (2026)</em>
+        [<a href="https://doi.org/10.1103/mngd-9khq">Publisher</a>]
+        [<a href="publications/Jami_PRE2026.pdf">PDF</a>]
+        <button onclick="toggleAbstract('abstract18')" style="background:none; color:blue; border:none; cursor:pointer;">Show Abstract</button>
+        <div id="abstract18" style="display:none; margin-top: 10px; font-size: 0.9em;">
+            <strong>Abstract:</strong> Vascular networks exhibit a remarkable diversity of architectures and transport mechanisms across biological systems. Inspired by embolism propagation in plant xylem, where air invades water-filled conduits under negative pressure, we study air penetration in compliant one-dimensional hydrodynamic networks experiencing mass loss by pervaporation. Using a theoretical framework grounded in biomimetic models, we show that embolism dynamics are shaped by the interplay between network compliance and viscous dissipation. In particular, the competition between two timescales (the pressure diffusion time, $\tau_\mathrm{diff}$, and the pervaporation time, $\tau_\mathrm{pv}$) governs the emergence of complex, history-dependent behaviors. When $\tau_\mathrm{diff} \sim \tau_\mathrm{pv}$, we uncover a nonlinear feedback between the internal pressure field and the embolism front, leading to transient depressurization and delayed interface motion. These results offer a minimal framework for understanding embolism dynamics in slow-relaxing vascular systems and provide design principles for soft microfluidic circuits with tunable, nonlinear responses.
         </div>
     </div>
-
+    
     <!-- Image Section -->
     <div style="flex: 1; text-align: right; max-width: 100px; margin-right: 10px;">
         <img src="" alt="" style="height: 80px; width: auto; object-fit: contain;">
