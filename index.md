@@ -3,7 +3,7 @@
 </div>
 
 <meta name="description" content="Personal website of Ludovic Keiser, CNRS Researcher specializing in soft matter physics, biomimetics, and microfluidics.">
-<meta name="keywords" content="Ludovic Keiser, physics, soft matter, biomimetics, microfluidics, cavitation, plant hydraulics, CNRS, Université Côte d'Azur, UniCA, soft matter, biomimetics, microfluidics, research">
+<meta name="keywords" content="Ludovic Keiser, physics, soft matter, biomimetics, microfluidics, cavitation, plant hydraulics, CNRS, Université Côte d'Azur, UniCA, soft matter, biomimetics, microfluidics, research, ERC Starting Grant, EMBIOMO, internship, stage, thèse, doctorat, PhD thesis, postdoc, post-doctorat, application, international">
 <meta name="author" content="Ludovic Keiser">
 
 
