@@ -9,7 +9,7 @@ description: "Ludovic Keiser and colleagues at INPHYNI study how embolism spread
 
 *Unraveling Multiscale Embolism Dynamics in Plant Leaves through Biomimetic Models*
 
-ERC Starting Grant 2025, 1 February 2026 – 31 January 2031. [<a href="https://doi.org/10.3030/101221625" target="_blank" rel="noopener noreferrer">DOI 10.3030/101221625</a>] [<a href="https://cordis.europa.eu/project/id/101221625" target="_blank" rel="noopener noreferrer">CORDIS</a>]
+ERC Starting Grant 2025, 1 February 2026 – 31 January 2031. [<a href="https://doi.org/10.3030/101221625" target="_blank" rel="noopener noreferrer">DOI 10.3030/101221625</a>]
 
 ## Research objectives
 
