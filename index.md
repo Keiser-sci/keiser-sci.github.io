@@ -20,20 +20,19 @@ Welcome to my personal research page. I am <strong>Ludovic Keiser</strong>, a [C
 
 ## Latest News
 
-- December 1, 2026 : Javiera Catalan, from Universidad de Santiago de Chile, joined the team as a PhD student on the ERC Project EMBIOMO. She will work with Xavier Noblin and myself. 
+- December 1, 2026 : Javiera Catalan, from <a href="https://www.usach.cl/" target="_blank" rel="noopener noreferrer">Universidad de Santiago de Chile</a>, joined the team as a PhD student on the ERC Project <a href="/erc_embiomo/"><strong>EMBIOMO</strong></a>. She will work with Xavier Noblin and myself.
 
-- June 1, 2026: [Paolo Botticini](https://bopaolo.github.io/), from Brescia Univ. (Italy), joined the team as a new postdoctoral researcher on the ERC Project EMBIOMO
+- June 1, 2026: <a href="https://bopaolo.github.io/" target="_blank" rel="noopener noreferrer">Paolo Botticini</a>, from <a href="https://www.unibs.it/en?lang=en" target="_blank" rel="noopener noreferrer">Brescia Univ.</a> (Italy), joined the team as a new postdoctoral researcher on the ERC Project <a href="/erc_embiomo/"><strong>EMBIOMO</strong></a>
 
-- May 1, 2026: Jakob Lehmann, from Wuppertal Univ. (Germany), joined the team as a new engineer on the ERC Project EMBIOMO
+- May 1, 2026: Jakob Lehmann, from <a href="https://www.uni-wuppertal.de/en/" target="_blank" rel="noopener noreferrer">Wuppertal Univ.</a> (Germany), joined the team as a new engineer on the ERC Project <a href="/erc_embiomo/"><strong>EMBIOMO</strong></a>
 
 - October 1, 2025: Karen Trevia started her PhD in the team, working with Christophe Raufaste and myself on interfacial hydrodynamics in the vicinity of rough permeable substrates.
 
-- September 4, 2025: I am delighted to announce that my project <a href="/embiomo/"><strong>EMBIOMO</strong></a> has been awarded an ERC Starting Grant. From February 2026 to January 2031, we will investigate how embolism propagates in plant leaves using high-speed imaging, biomimetic microfluidics and theoretical modelling. [<a href="/erc_embiomo/">Project website</a>], [<a href="https://doi.org/10.3030/101221625" target="_blank" rel="noopener noreferrer">DOI</a>]
+- September 4, 2025: I am delighted to announce that my project <a href="/erc_embiomo/"><strong>EMBIOMO</strong></a> has been awarded an ERC Starting Grant. From February 2026 to January 2031, we will investigate how embolism propagates in plant leaves using high-speed imaging, biomimetic microfluidics and theoretical modelling. [<a href="/erc_embiomo/">Project website</a>], [<a href="https://doi.org/10.3030/101221625" target="_blank" rel="noopener noreferrer">DOI</a>]
 
-- December 3-5, 2025: we organized the fourth edition of the international conference "Fluids and Complexity" in Nice, together with Baptiste Blanc (Univ. Côte d'Azur), Rudy Valette and Romain Castellani (Mines Paris PSL). Find more details on the [website](https://fcomplexity4.sciencesconf.org/).
+- December 3-5, 2025: we organized the fourth edition of the international conference "Fluids and Complexity" in Nice, together with Baptiste Blanc (Univ. Côte d'Azur), Rudy Valette and Romain Castellani (Mines Paris PSL). Find more details on the <a href="https://fcomplexity4.sciencesconf.org/" target="_blank" rel="noopener noreferrer">website</a>.
 
-- Together with Céline Cohen and Philippe Thomen, we have organized the plenary days of the GDR Microfluidics and Nanofluidics. This 2-day conference was held in Nice (Hôtel Le Saint-Paul) on November 18-19, 2024. **We had 100 participants, from more than 20 labs in France**, see the [conference website](https://gdr-mnf-2024.sciencesconf.org)!
-
+- Together with Céline Cohen and Philippe Thomen, we have organized the plenary days of the GDR Microfluidics and Nanofluidics. This 2-day conference was held in Nice (Hôtel Le Saint-Paul) on November 18-19, 2024. **We had 100 participants, from more than 20 labs in France**, see the <a href="https://gdr-mnf-2024.sciencesconf.org/" target="_blank" rel="noopener noreferrer">conference website</a>!
 
 ## Recent Publications
 
