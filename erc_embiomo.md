@@ -39,7 +39,7 @@ Institut de Physique de Nice (INPHYNI) · Université Côte d’Azur, CNRS · Ni
 
 - [Ludovic Keiser](/) · Principal investigator
 - [Paolo Botticini](https://bopaolo.github.io/){: target="_blank" rel="noopener noreferrer"} · Postdoctoral researcher
-- Javiera Catalan · PhD student working with Ludovic Keiser and Xavier Noblin
+- Javiera Catalan · PhD student
 - Jakob Lehmann · Research engineer
 
 {% assign group_photo = site.static_files | where: "path", "/images/embiomo/team.jpg" | first %}
