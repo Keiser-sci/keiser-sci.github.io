@@ -3,7 +3,7 @@ layout: default
 title: "Publications"
 ---
 
-I conduct research at the [Institut de Physique de Nice](https://inphyni.univ-cotedazur.eu) in Nice, France, where I am a member of the [MIMIC](https://inphyni.univ-cotedazur.eu/sites/mimic) and Complex Fluids teams.
+I conduct research at the [Institut de Physique de Nice](https://inphyni.univ-cotedazur.eu) in Nice, France, where I am a member of the [MIMIC](https://inphyni.univ-cotedazur.eu/sites/mimic) team.
 
 **Address:**  
 Institut de Physique de Nice  
