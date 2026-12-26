@@ -5,6 +5,11 @@ permalink: /erc_embiomo/
 description: "Ludovic Keiser and colleagues at INPHYNI study how embolism spreads through leaf xylem using high-speed imaging, microfluidics and network models."
 ---
 
+{% assign logo = site.static_files | where: "path", "/images/embiomo/erc-eu.png" | first %}
+{% if logo %}
+<img src="{{ logo.path | relative_url }}" width="220" style="float: right; max-width: 32%; height: auto; margin: 0 0 0.6em 1em;" alt="Funded by the European Union and the European Research Council">
+{% endif %}
+
 # EMBIOMO
 
 *Unraveling Multiscale Embolism Dynamics in Plant Leaves through Biomimetic Models*
