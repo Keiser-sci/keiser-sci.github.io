@@ -28,9 +28,9 @@ Welcome to my personal research page. I am <strong>Ludovic Keiser</strong>, a [C
 
 - October 1, 2025: Karen Trevia started her PhD in the team, working with Christophe Raufaste and myself on interfacial hydrodynamics in the vicinity of rough permeable substrates.
 
-- September 4, 2025: I am pleased to announce that my proposal [EMBIOMO](https://cordis.europa.eu/project/id/101221625) has been awarded a **Starting Grant** by the European Research Council for the period 2026–2030. We will develop experimental and theoretical models to gain deeper insights into the dynamics of **embolism** in plant leaves
+- September 4, 2025: I am delighted to announce that my project <a href="/embiomo/"><strong>EMBIOMO</strong></a> has been awarded an ERC Starting Grant. From February 2026 to January 2031, we will investigate how embolism propagates in plant leaves using high-speed imaging, biomimetic microfluidics and theoretical modelling. [<a href="/erc_embiomo/">Project website</a>], [<a href="https://doi.org/10.3030/101221625" target="_blank" rel="noopener noreferrer">DOI</a>]
 
-- We are organizing the fourth edition of the international conference "Fluids and Complexity", in December 3-5, 2025 in Nice, together with Baptiste Blanc (Univ. Côte d'Azur), Rudy Valette and Romain Castellani (Mines Paris PSL). Find more details on the [website](https://fcomplexity4.sciencesconf.org/), abstract submissions are still open.
+- December 3-5, 2025: we organized the fourth edition of the international conference "Fluids and Complexity" in Nice, together with Baptiste Blanc (Univ. Côte d'Azur), Rudy Valette and Romain Castellani (Mines Paris PSL). Find more details on the [website](https://fcomplexity4.sciencesconf.org/).
 
 - Together with Céline Cohen and Philippe Thomen, we have organized the plenary days of the GDR Microfluidics and Nanofluidics. This 2-day conference was held in Nice (Hôtel Le Saint-Paul) on November 18-19, 2024. **We had 100 participants, from more than 20 labs in France**, see the [conference website](https://gdr-mnf-2024.sciencesconf.org)!
 
