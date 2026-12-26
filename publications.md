@@ -72,7 +72,7 @@ title: "Publications"
 
     <!-- Image Section -->
     <div style="flex: 1; text-align: right; max-width: 100px; margin-right: 10px;">
-        <img src="" alt="" style="height: 80px; width: auto; object-fit: contain;">
+        <img src="/images/article_illustration/Keiser2025.png" alt="Bubble removal in gas-permeable microfluidic channels" style="height: 80px; width: auto; object-fit: contain;">
     </div>
 </li>
 
