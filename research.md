@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Publications"
+title: "Research | Ludovic Keiser"
 ---
 
 <h3><strong>Biofluids and Vascular Networks</strong></h3>
