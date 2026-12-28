@@ -114,35 +114,75 @@
             text-decoration: underline;
         }
 
-        /* Responsive Adjustments for Smaller Screens */
         @media (max-width: 768px) {
             .header {
-                flex-direction: column;
-                align-items: center;
+                justify-content: center;
+                gap: 8px 20px;
+                padding: 12px 8px;
             }
 
             .header h1 {
-                font-size: 1.8em;
-                margin: 10px 0;
+                order: -1;
+                flex-basis: 100%;
+                font-size: 1.8em !important;
+                line-height: 1.25;
             }
 
             .header img {
-                max-height: 50px; /* Adjust logo size on smaller screens */
+                max-height: clamp(24px, 8vw, 36px);
+            }
+
+            .nav {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                padding: 4px;
+            }
+
+            .nav a {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 44px;
+                margin: 0;
+                padding: 0 4px;
+                font-size: 1em;
+                line-height: 1.25;
+                text-wrap: balance;
             }
 
             .container {
+                box-sizing: border-box;
                 width: 95%;
+                margin: 12px auto;
+                padding: 14px;
+                overflow-wrap: anywhere;
+            }
+
+            .container img,
+            .container iframe,
+            .container video {
+                max-width: 100%;
+            }
+
+            .container iframe[src*="youtube"] {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 16 / 9;
+            }
+
+            .container li > div {
+                min-width: 0;
+            }
+
+            .container img[src*="/article_illustration/"] {
+                height: auto !important;
+                max-height: 80px;
             }
         }
 
-        @media (max-width: 480px) {
-            .nav a {
-                display: block;
-                margin: 10px 0;
-            }
-
-            .header h1 {
-                font-size: 1.5em;
+        @media (min-width: 640px) and (max-width: 768px) {
+            .nav {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
             }
         }
     </style>
