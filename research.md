@@ -25,10 +25,6 @@ On the theoretical side, we have introduced minimal models to capture nonlinear 
 This interdisciplinary work, developed in close collaboration with plant physiologists, aims to provide quantitative insights into drought-induced hydraulic failure in leaves and inform traits-based predictions of plant vulnerability.
 </p>
 
-<p>
-If you are interested in this subject — for a discussion, a collaboration, or for a job opportunity — do not hesitate to contact us.
-</p>
-
 <h3><strong>Interfacial Hydrodynamics in Confined Media</strong></h3>
 
 <p>
