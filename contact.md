@@ -22,7 +22,7 @@ Our lab is in the Nice Méridia district, west of Nice.
 <div style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center;">
 
   <figure style="flex:3 1 320px; min-width:0; margin:0;">
-    <img src="/images/inphyni-building.png"
+    <img src="/images/contact/inphyni-building.png"
          alt="Architectural rendering of INPHYNI with palm trees in front of the building"
          width="1280" height="720"
          style="display:block; width:100%; height:auto; border-radius:8px;">
