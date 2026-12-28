@@ -6,10 +6,10 @@
 <meta name="keywords" content="Ludovic Keiser, physics, soft matter, biomimetics, microfluidics, cavitation, plant hydraulics, CNRS, Université Côte d'Azur, UniCA, soft matter, biomimetics, microfluidics, research, ERC Starting Grant, EMBIOMO, internship, stage, thèse, doctorat, PhD thesis, postdoc, post-doctorat, application, international">
 <meta name="author" content="Ludovic Keiser">
 
+Welcome to my personal research page. I am <strong>Ludovic Keiser</strong>, a <a href="https://www.cnrs.fr/en" target="_blank" rel="noopener noreferrer">CNRS</a> researcher working at Institut de Physique de Nice (<a href="https://inphyni.univ-cotedazur.eu" target="_blank" rel="noopener noreferrer">INPHYNI</a>), Université Côte d'Azur (<a href="https://univ-cotedazur.eu" target="_blank" rel="noopener noreferrer">UniCA</a>), Nice, France.
 
-Welcome to my personal research page. I am <strong>Ludovic Keiser</strong>, a [CNRS](https://www.cnrs.fr/en) researcher working at Institut de Physique de Nice ([INPHYNI](https://inphyni.univ-cotedazur.eu)), Université Côte d'Azur ([UniCA](https://univ-cotedazur.eu)), Nice, France. 
 
-<strong>Online research profiles</strong>: [Google Scholar](https://scholar.google.com/citations?user=Sh1jAqMAAAAJ&hl=fr&oi=ao), [ORCID: 0000-0002-1681-9606](https://orcid.org/0000-0002-1681-9606), [ResearchGate](https://www.researchgate.net/profile/Ludovic-Keiser).
+<strong>Online research profiles</strong>: <a href="https://scholar.google.com/citations?user=Sh1jAqMAAAAJ&amp;hl=fr&amp;oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a>, <a href="https://orcid.org/0000-0002-1681-9606" target="_blank" rel="noopener noreferrer">ORCID: 0000-0002-1681-9606</a>, <a href="https://www.researchgate.net/profile/Ludovic-Keiser" target="_blank" rel="noopener noreferrer">ResearchGate</a>.
 
 ## Research Interests
 
