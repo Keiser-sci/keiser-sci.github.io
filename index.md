@@ -36,10 +36,13 @@ Welcome to my personal research page. I am <strong>Ludovic Keiser</strong>, a [C
 
 ## Recent Publications
 
-1. Nonlinear dynamics of air invasion in one-dimensional compliant fluid networks, *Physical Review E*, 113 (2026): 015103, [doi](https://doi.org/10.1103/mngd-9khq), [pdf](/publications/Jami_PRE2026.pdf)
-2. Bubble removal in microfluidic channels surrounded by gas-permeable media: experiments and a predictive model., *Lab on a Chip*, 25(2025): 5030-5042, [doi](https://doi.org/10.1039/D5LC00407A), [pdf](publications/Keiser_LoaC2025_editor.pdf)
-3. Channel deformations during elastocapillary spreading of gaseous embolisms in biomimetic leaves, *Interface Focus*, 15,2 (2025) 20240060, [doi](https://doi.org/10.1098/rsfs.2024.0060), [pdf](publications/Gauci2025_InterfaceFocus.pdf)
-4. Releasing long bubbles trapped in thin capillaries via tube centrifugation and inclination, *Journal of Fluid Mechanics*, 999 (2024): A9, [doi](https://doi.org/10.1017/jfm.2024.746), [pdf](/publications/Marcotte_JFM_2024_editor.pdf)
+1. Nonlinear dynamics of air invasion in one-dimensional compliant fluid networks, *Physical Review E*, 113 (2026): 015103, <a href="https://doi.org/10.1103/mngd-9khq" target="_blank" rel="noopener noreferrer">doi</a>, <a href="/publications/Jami_PRE2026.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+
+2. Bubble removal in microfluidic channels surrounded by gas-permeable media: experiments and a predictive model, *Lab on a Chip*, 25 (2025): 5030–5042, <a href="https://doi.org/10.1039/D5LC00407A" target="_blank" rel="noopener noreferrer">doi</a>, <a href="/publications/Keiser_LoaC2025_editor.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+
+3. Channel deformations during elastocapillary spreading of gaseous embolisms in biomimetic leaves, *Interface Focus*, 15 (2025): 20240060, <a href="https://doi.org/10.1098/rsfs.2024.0060" target="_blank" rel="noopener noreferrer">doi</a>, <a href="/publications/Gauci2025_InterfaceFocus.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+
+4. Releasing long bubbles trapped in thin capillaries via tube centrifugation and inclination, *Journal of Fluid Mechanics*, 999 (2024): A9, <a href="https://doi.org/10.1017/jfm.2024.746" target="_blank" rel="noopener noreferrer">doi</a>, <a href="/publications/Marcotte_JFM_2024_editor.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
 
 ## Contact
 You can reach me at: ludovic.keiser[at]univ-cotedazur.fr
