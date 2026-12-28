@@ -455,11 +455,21 @@ Si la goutte contient suffisamment d'alcool, elle donne naissance en quelques se
 <!-- JavaScript to toggle abstracts -->
 <script>
     function toggleAbstract(id) {
-        var element = document.getElementById(id);
+        const element = document.getElementById(id);
+        const button = document.querySelector(
+            `button[onclick="toggleAbstract('${id}')"]`
+        );
+
+        if (!element || !button) return;
+
         if (element.style.display === "none") {
             element.style.display = "block";
+            button.textContent = "Hide Abstract";
+            button.setAttribute("aria-expanded", "true");
         } else {
             element.style.display = "none";
+            button.textContent = "Show Abstract";
+            button.setAttribute("aria-expanded", "false");
         }
     }
 </script>
