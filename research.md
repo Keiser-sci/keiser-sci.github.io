@@ -14,11 +14,11 @@ To unravel this phenomenon, we develop biomimetic microfluidic models of xylem n
 </p>
 
 <p>
-In 2022, we established how a single constriction induces sudden embolism jumps due to nonlinear pressure build-up and release (<a href="publications/Keiser2022_JFM.pdf" target="_blank">Keiser et al., JFM 2022</a>). Building on this, we demonstrated in 2024 how networks of constrictions generate hierarchical and intermittent embolism propagation, mirroring observations in real <em>Adiantum</em> leaves (<a href="publications/Keiser2024_JRSI.pdf" target="_blank">Keiser et al., JRSI 2024</a>). We recently extended this work by coupling real-time pressure measurements and channel deformations, shedding light on the interplay between capillarity, compliance, and hydrodynamic resistance in complex vascular structures (<a href="publications/Gauci2024_arXiv.pdf" target="_blank">Gauci et al., arXiv 2024</a>).
+In 2022, we established how a single constriction induces sudden embolism jumps due to nonlinear pressure build-up and release (<a href="publications/Keiser2022_JFM.pdf" target="_blank">Keiser et al., JFM 2022</a>). Building on this, we demonstrated in 2024 how networks of constrictions generate hierarchical and intermittent embolism propagation, mirroring observations in real <em>Adiantum</em> leaves (<a href="publications/Keiser2024_JRSI.pdf" target="_blank">Keiser et al., JRSI 2024</a>). We recently extended this work by coupling real-time pressure measurements and channel deformations, shedding light on the interplay between capillarity, compliance, and hydrodynamic resistance in complex vascular structures (<a href="publications/Gauci2025_InterfaceFocus.pdf" target="_blank">Gauci et al., Interface Focus 2025</a>).
 </p>
 
 <p>
-On the theoretical side, we have introduced minimal models to capture nonlinear feedback between internal pressure and front dynamics in compliant networks, revealing history-dependent behaviors that cannot be explained by local thresholds alone (<a href="publications/Jami2025_arXiv.pdf" target="_blank">Jami et al., arXiv 2025</a>).
+On the theoretical side, we have introduced minimal models to capture nonlinear feedback between internal pressure and front dynamics in compliant networks, revealing history-dependent behaviors that cannot be explained by local thresholds alone (<a href="publications/Jami_PRE2026.pdf" target="_blank">Jami et al., Phys. Rev. E 2026</a>).
 </p>
 
 <p>
@@ -43,7 +43,7 @@ Our core interest lies in understanding how the motion of bubbles, droplets, or 
   <li><a href="publications/Keiser2018_JFM.pdf" target="_blank">Keiser et al., 2018 (JFM)</a> – Viscous sedimentation regimes in Hele-Shaw cells.</li>
   <li><a href="publications/Keiser2019_PRL.pdf" target="_blank">Keiser et al., 2019 (PRL)</a> – Paradoxical lubrication in rough confinement.</li>
   <li><a href="publications/Marcotte_JFM_2024_editor.pdf" target="_blank">Marcotte et al., 2024 (JFM)</a> – Releasing stuck bubbles via rotation and inclination.</li>
-  <li> Keiser et al., 2025 (in prep) – Non-monotonic volume-dependence of bubble speed in sealed tubes.</li>
+  <li> Keiser et al., 2026 (written) – Diverging Volume Sensitivity of Bubble Mobility in Capillary Tubes.</li>
 </ul>
 
 <p>
