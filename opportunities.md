@@ -1,30 +1,32 @@
 ---
 layout: default
-title: "Opportunities"
+title: "Internships, PhD and postdoctoral opportunities | Ludovic Keiser"
+description: "Explore a Master's internship in microfluidics with a possible PhD starting in October 2027, and other research opportunities at INPHYNI in Nice, France."
 ---
+
 # Opportunities
 
-<strong style="color: #007acc;">In general</strong>
+## Master's internship in microfluidics
 
-We are always seeking motivated students and young researchers to join our team. Feel free to contact me to discuss potential opportunities at: ludovic.keiser[at]univ-cotedazur.fr
+We are looking for a **final-year Master's student (M2)** to join us at the [Institut de Physique de Nice (INPHYNI)](/contact), France. We would particularly like to hear from students interested in continuing with a **PhD starting in October 2027**. [How to apply](#how-to-apply)
 
-<div style="display: flex; align-items: center; background-color: #ffeb3b; padding: 20px; border: 2px solid #f57c00; border-radius: 5px; margin-bottom: 20px;">
-    <img src="/images/exclamation_bis.png" alt="Alert Icon" style="width: 100px; height: auto; margin-right: 15px;">
-    <div>
-        <h2 style="margin: 0; color: #d32f2f;">PhD Opportunities</h2>
-        <p style="margin: 5px 0;"> We are looking for a M2 intern who is interested by following up as a PhD student in October 2027. He/She will work on the development of compliant microfluidic fluid networks.
-            
-For more information, contact us by email: ludovic.keiser[at]univ-cotedazur.fr</p>
-    </div>
-</div>
+The project involves developing microfluidic networks with deformable walls. When air enters a water-filled channel, the pressure changes and the walls deform. How does this affect the time it takes for air to reach the next channel?
 
+This question is central to our work on embolism in leaf veins. For background, see the ERC project [EMBIOMO](/erc_embiomo/) and our paper on <a href="/publications/Jami_PRE2026.pdf" target="_blank" rel="noopener noreferrer">air invasion in compliant networks</a> (Jami et al., *Physical Review E*, 2026).
 
- <h2 style="margin: 0; color: #d32f2f;">Postdoc opportunities</h2>
- Motivated young researchers are encouraged to contact us. In addition to position openings in our group, we can collaborate to develop proposals for submission to various local, national, and international funding opportunities.
+## Other internships
 
+We welcome enquiries from Bachelor's and Master's students. Depending on your interests and the time you have available, an internship could involve experiments, numerical simulations or theoretical work.
 
-<h2 style="margin: 0; color: #d32f2f;">Internship opportunities</h2>
-We are always happy to welcome Bachelor and Master students for internships (experimental, numerical or theoretical), contact us and we can discuss the perimeter of the internship that would suit best with the duration, your background and your interests.
+For example, you could study how a bubble moves through a narrow tube or how surface roughness affects the motion of a droplet. You can read more about our [research](/research) and meet the [team](/people/).
 
+## Postdoctoral fellowships
 
+If you would like to work with us in Nice, I would be happy to discuss a joint fellowship proposal. One possibility is a <a href="https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships" target="_blank" rel="noopener noreferrer">Marie Skłodowska-Curie Postdoctoral Fellowship</a>.
 
+<h2 id="how-to-apply">How to apply</h2>
+
+Please email me at [ludovic.keiser@univ-cotedazur.fr](mailto:ludovic.keiser@univ-cotedazur.fr) with your CV and a few lines about the research question you would like to explore.
+
+- **Internships** — Please include your degree programme, available dates and preferred duration. For the M2 project, let me know whether you are considering a PhD.
+- **Postdoctoral fellowships** — Please outline your project idea and mention any funding scheme or deadline you have in mind.
