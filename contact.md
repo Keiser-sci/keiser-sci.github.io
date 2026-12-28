@@ -2,8 +2,7 @@
 layout: default
 title: "Contact | Ludovic Keiser"
 ---
-
-I conduct research at the [Institut de Physique de Nice](https://inphyni.univ-cotedazur.eu) in Nice, France, where I am a member of the [MIMIC](https://inphyni.univ-cotedazur.eu/sites/mimic) team.
+I conduct research at the <a href="https://inphyni.univ-cotedazur.eu" target="_blank" rel="noopener noreferrer">Institut de Physique de Nice</a> in Nice, France, where I am a member of the <a href="https://inphyni.univ-cotedazur.eu/sites/mimic" target="_blank" rel="noopener noreferrer">MIMIC</a> team.
 
 **Address:**  
 Institut de Physique de Nice  
