@@ -2,7 +2,7 @@
 layout: default
 title: "Gallery | Ludovic Keiser"
 description: "Films, image sequences and experiments on droplets, interfacial instabilities and embolism in leaves and microfluidic networks."
-published: false
+published: true
 permalink: /gallery/
 ---
 
