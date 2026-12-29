@@ -132,7 +132,7 @@ We also study how interfaces destabilise in thin films and coatings. In a wedge,
 </p>
 
 <p>
-On a vertical fibre, a draining liquid coating typically forms a train of beads. Our stability analysis shows that when the fibre is off-centre, the uneven distribution of shear can sustain a helical wave instead (<a href="/publications/Eghbali2022_JFM.pdf" target="_blank" rel="noopener noreferrer">Eghbali et al., JFM 2022</a>). Both Marangoni bursting and helical drainage can be seen in the <a href="/videos" target="_blank" rel="noopener noreferrer">video gallery</a>.
+On a vertical fibre, a draining liquid coating typically forms a train of beads. Our stability analysis shows that when the fibre is off-centre, the uneven distribution of shear can sustain a helical wave instead (<a href="/publications/Eghbali2022_JFM.pdf" target="_blank" rel="noopener noreferrer">Eghbali et al., JFM 2022</a>). Both Marangoni bursting and helical drainage can be seen in the <a href="/gallery" target="_blank" rel="noopener noreferrer">video gallery</a>.
 </p>
 
 
