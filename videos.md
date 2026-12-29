@@ -1,16 +1,19 @@
 ---
-layout: default
-title: "Videos"
+layout: null
+permalink: /videos.html
 ---
-<strong style="color: #007acc;">Videos</strong>
 
-Marangoni bursting
-
-<div style="text-align: center;">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DgA5ZKRR0vM?si=YbPClsafd9zngr4A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-Helical drainage
-<div style="text-align: center;">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xzqeVXSBCgE?si=o7_vwoysRVAlinIE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Gallery | Ludovic Keiser</title>
+    <link rel="canonical" href="https://keiser-sci.github.io/gallery/">
+    <meta http-equiv="refresh" content="0; url=/gallery/">
+</head>
+<body>
+    <p>
+        <a href="/gallery/">Open the scientific gallery</a>
+    </p>
+</body>
+</html>
